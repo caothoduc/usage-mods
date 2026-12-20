@@ -34,6 +34,36 @@
       "source": "./plugins/savings",
       "description": "/savings: what the mods saved, today and in this chat",
       "version": "0.1.0"
+    },
+    {
+      "name": "cache-tax",
+      "source": { "source": "github", "repo": "caothoduc/cache-tax" },
+      "description": "Keeps the prompt cache warm during breaks and shows the estimated cost before a cold send (fork of karanb192/cache-tax)"
+    },
+    {
+      "name": "reflect-learnings",
+      "source": { "source": "github", "repo": "caothoduc/claude-reflect" },
+      "description": "Self-learning: captures corrections and updates CLAUDE.md (fork of BayramAnnakov/claude-reflect)"
+    },
+    {
+      "name": "reflect-mod",
+      "source": { "source": "git-subdir", "url": "https://github.com/caothoduc/claude-reflect.git", "path": "mod" },
+      "description": "claude-reflect as a Claude Code mod (fork of BayramAnnakov/claude-reflect)"
+    },
+    {
+      "name": "mattpocock-skills",
+      "source": { "source": "github", "repo": "caothoduc/skills" },
+      "description": "Matt Pocock's engineering skills (fork of mattpocock/skills)"
+    },
+    {
+      "name": "prompt-cache-control",
+      "source": { "source": "git-subdir", "url": "https://github.com/caothoduc/claude-code-templates.git", "path": "cli-tool/components/mods/observability/prompt-cache-control" },
+      "description": "Prompt-cache meter above the prompt (fork of davila7/claude-code-templates)"
+    },
+    {
+      "name": "human-gate",
+      "source": { "source": "git-subdir", "url": "https://github.com/caothoduc/claude-code-templates.git", "path": "cli-tool/components/mods/security/human-gate" },
+      "description": "Holds irreversible tool calls for a person (fork of davila7/claude-code-templates)"
     }
   ]
 }
