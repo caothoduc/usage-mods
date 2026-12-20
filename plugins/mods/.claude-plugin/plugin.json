@@ -1,0 +1,7 @@
+{
+  "name": "mods",
+  "version": "0.1.0",
+  "description": "/mods opens a pane that lists every mod installed on this computer, from any marketplace, with an On/Off switch each. Switching runs Claude Code's own plugin enable and disable, then reloads plugins",
+  "author": { "name": "Nhật Anh AI" },
+  "types": "./types/index.d.ts"
+}

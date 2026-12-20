@@ -1,0 +1,39 @@
+{
+  "name": "usage-mods",
+  "owner": {
+    "name": "Nhật Anh AI"
+  },
+  "description": "Three Claude Code mods that make your usage last longer, plus a /savings pane and a /mods switchboard",
+  "plugins": [
+    {
+      "name": "read-router",
+      "source": "./plugins/read-router",
+      "description": "Big files and connector results are read by Haiku first; Claude gets notes and the path",
+      "version": "0.1.0"
+    },
+    {
+      "name": "subagent-router",
+      "source": "./plugins/subagent-router",
+      "description": "Simple sub-agent jobs run on Haiku, everyday ones on Sonnet, hard ones stay on the main model",
+      "version": "0.1.0"
+    },
+    {
+      "name": "effort-optimizer",
+      "source": "./plugins/effort-optimizer",
+      "description": "Haiku checks each prompt and offers to switch the real effort level before Claude starts",
+      "version": "0.1.0"
+    },
+    {
+      "name": "mods",
+      "source": "./plugins/mods",
+      "description": "/mods: every mod installed on this computer, with an On/Off switch each",
+      "version": "0.1.0"
+    },
+    {
+      "name": "savings",
+      "source": "./plugins/savings",
+      "description": "/savings: what the mods saved, today and in this chat",
+      "version": "0.1.0"
+    }
+  ]
+}

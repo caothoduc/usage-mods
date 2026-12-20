@@ -1,0 +1,22 @@
+{
+  "name": "read-router",
+  "version": "0.1.0",
+  "description": "Big files and big connector results are read by Haiku first (Sonnet as an option); Claude gets notes and the path. A side pane shows each hand-off. /read-router full lets the next one through whole",
+  "author": { "name": "Nhật Anh AI" },
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "helperModel": {
+      "type": "string",
+      "title": "Helper model",
+      "description": "Who reads big files and results before Claude: haiku (cheapest) or sonnet (more careful)",
+      "default": "haiku",
+      "options": ["haiku", "sonnet"]
+    },
+    "minTokens": {
+      "type": "number",
+      "title": "File size that goes to the helper (tokens)",
+      "description": "A file read over about this many tokens gets notes instead of the full text",
+      "default": 2000
+    }
+  }
+}

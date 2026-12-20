@@ -1,0 +1,7 @@
+{
+  "name": "effort-optimizer",
+  "version": "0.1.0",
+  "description": "Haiku reads each prompt and picks the effort it needs. The prompt waits, a Switch or Keep dialog appears, Switch runs the real /effort so the picker shows it, then the prompt goes in. Your own level comes back at the next session start",
+  "author": { "name": "Nhật Anh AI" },
+  "types": "./types/index.d.ts"
+}

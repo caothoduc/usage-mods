@@ -1,0 +1,7 @@
+{
+  "name": "savings",
+  "version": "0.1.0",
+  "description": "/savings opens a side pane with what the usage mods saved: today and this chat, before and after, helper costs, and this chat's real context size and cost",
+  "author": { "name": "Nhật Anh AI" },
+  "types": "./types/index.d.ts"
+}
